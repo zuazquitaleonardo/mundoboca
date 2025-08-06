@@ -1,0 +1,106 @@
+@font-face{
+	font-family:"SS Nickson One";
+	src:url("fuentes/S&S Nickson One.otf");
+}
+
+body{
+	background-image : url("fondos/fondo1.jpg") ;
+}
+
+h1{
+	text-align:center;
+	color:#efb810;
+	background-color:#1d63bf;
+	font-size:35px;
+	margin-left:5%;
+	margin-right:5%;
+	letter-spacing:20px;
+	border-style:groove;
+	border-width:10px;
+	border-color:#efb810;
+	border-top-style:solid;
+	border-bottom-style:solid;
+	font-family:"SS Nickson One";
+	
+}
+
+h2{
+	color:#1d63bf;
+	background-color:#efb810;
+	font-size:30px;
+	margin-left:5%;
+	font-family:"SS Nickson One";
+	
+}	
+
+h3{
+	color:#ffbd24;
+	font-size:40px;
+	text-align:center;
+	font-family:"SS Nickson One";
+	
+}
+
+h4{
+	color:#ffbd24;
+	font-size:30px;
+	margin-left:5%;
+	margin-right:30%;
+	font-family:"SS Nickson One";
+	
+}
+
+p{
+	color:#d99e14;
+	text-align:justify;
+	line-height:25px;
+	margin-left:4%;
+	margin-right:4%;
+	font-size:25px;
+	font-family:"SS Nickson One";
+	
+}
+
+li{
+    color:#1a35ad;
+	text-shadow: 2px 2px 3px #6fa5fc;
+	margin: auto;
+	line-height:30px;
+	font-size:20px;
+	font-family:"SS Nickson One";
+	
+}
+
+img{
+	border-radius:100px;
+	border-style:ridge;
+	margin:2%;
+	line-height:2%;
+	border-width:10px;
+	border-color:#efb810;
+	
+}
+
+a:link{
+	color:#ffffff;
+    text-shadow:
+}
+
+a:visited{
+	color:red;
+	font-size:15px;
+	margin:2%;
+	text-decoration:none;
+	
+}
+.azules{
+	color:#1a35ad;
+	text-shadow: 2px 2px 3px #6fa5fc;
+	font-family:"SS Nickson One";
+}
+
+.amarillos{
+	color:#ffbd24;
+	text-shadow: 2px 2px 3px #f06a11;
+	font-family:"SS Nickson One";
+}
